@@ -1,0 +1,25 @@
+
+.bg {
+  background-color: var(--lh--theme--light--background);
+}
+
+.bg-off {
+  background-color: var(--lh--theme--light--background-off);
+}
+
+.bg-dark {
+  background-color: var(--lh--theme--light--dark);
+}
+
+.text-contrast {
+  color: var(--lh--theme--light--background)
+}
+
+.text-faded {
+  color: #707376;
+}
+
+/* Flex */
+.divider {
+  flex: 1;
+}
