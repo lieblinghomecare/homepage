@@ -1,8 +1,19 @@
 
 .card-list {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-items: center;
   gap: 2rem;
+}
+@media (max-width: 1200px) {
+  .card-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .card-list {
+    grid-template-columns: repeat(1, 1fr);
+  }
 }
 
 .card {
@@ -10,7 +21,7 @@
   border-radius: 12px;
   box-shadow: 0 6px 30px 7px #2125471a;
   padding: 3rem;
-  width: clamp(240px, 30%, 420px);
+  width: clamp(240px, 100%, 420px);
 
   transform-origin: center;
   transition-duration: 200ms;
