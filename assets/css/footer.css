@@ -8,7 +8,7 @@
 #footer .content-wrapper {
   display: flex;
   flex-direction: row;
-  justify-content: center;
+  justify-content: space-around;
 
   color: #929ba8;
   padding: 4rem 0;
@@ -56,10 +56,6 @@
   #footer h4 {
     font-size: 1.4rem;
   }
-}
-
-#footer .content-wrapper * {
-  flex: 1;
 }
 
 #footer .logo {

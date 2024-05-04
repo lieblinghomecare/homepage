@@ -118,10 +118,16 @@
 #contact h1 {
   margin: auto;
   width: fit-content;
+  margin-bottom: 1em;;
 }
 
 @media (max-width: 768px) {
   #contact h1 {
     width: min-content;
   }
+}
+
+#contact .contact-form input:not(:checked) + div [class*='choice-option__Item-'],
+#contact .contact-form [class*='TextControlBase__TextControlBaseContainer-'] {
+  background-color: var(--lh--theme--light--background) !important;
 }
