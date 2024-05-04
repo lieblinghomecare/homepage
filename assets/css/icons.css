@@ -1,0 +1,51 @@
+i.icon {
+  background-repeat: no-repeat;
+  background-size: contain;
+  filter: var(--lh--theme--light--primary--filter);
+  height: 48px;
+  /* width: 48px; */
+}
+
+i.icon.icon--bathrobe {
+  background-image: url('../../assets/icon/icons8/icons8-bathrobe-50.png');
+}
+
+i.icon.icon--car {
+  background-image: url('../../assets/icon/icons8/icons8-car-50.png');
+}
+
+i.icon.icon--cleaning {
+  background-image: url('../../assets/icon/icons8/icons8-cleaning-50.png');
+}
+
+i.icon.icon--email {
+  background-image: url('../../assets/icon/icons8/icons8-email-50.png');
+}
+
+i.icon.icon--hair-washing-sink {
+  background-image: url('../../assets/icon/icons8/icons8-hair-washing-sink-50.png');
+}
+
+i.icon.icon--heart {
+  background-image: url('../../assets/icon/icons8/icons8-heart-50.png');
+}
+
+i.icon.icon--paw {
+  background-image: url('../../assets/icon/icons8/icons8-paw-50.png');
+}
+
+i.icon.icon--phone {
+  background-image: url('../../assets/icon/icons8/icons8-phone-50.png');
+}
+
+i.icon.icon--shower {
+  background-image: url('../../assets/icon/icons8/icons8-shower-50.png');
+}
+
+i.icon.icon--tableware {
+  background-image: url('../../assets/icon/icons8/icons8-tableware-50.png');
+}
+
+i.icon.icon--wash-your-hands {
+  background-image: url('../../assets/icon/icons8/icons8-wash-your-hands-50.pn');
+}

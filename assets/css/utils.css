@@ -1,0 +1,54 @@
+
+.bg {
+  background-color: var(--lh--theme--light--background);
+}
+
+.bg-off {
+  background-color: var(--lh--theme--light--background-off);
+}
+
+.bg-dark {
+  background-color: var(--lh--theme--light--dark);
+}
+
+.text-contrast {
+  color: var(--lh--theme--light--background)
+}
+
+.text-faded {
+  color: #707376;
+}
+
+/* Flex */
+.divider {
+  flex: 1;
+}
+.flex-shrink-0 {
+  flex-shrink: 0;
+}
+
+@media (max-width: 1400px) {
+  .xl-hide {
+    display: none;
+  }
+}
+@media (max-width: 1200px) {
+  .lg-hide {
+    display: none;
+  }
+}
+@media (max-width: 992px) {
+  .md-hide {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  .sm-hide {
+    display: none;
+  }
+}
+@media (max-width: 576px) {
+  .xs-hide {
+    display: none;
+  }
+}

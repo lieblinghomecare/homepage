@@ -1,0 +1,117 @@
+:root {
+  --page--content--max-width: clamp(94vw, 100%, calc(1020px - 4rem));
+
+  font-size: 18px;
+}
+
+html {
+  /* Breakpoints */
+  --bp-lg: 1200px;
+  --bp-md: 992px;
+  --bp-sm: 768px;
+  --bp-xs: 576px;
+
+
+  /* Theme */
+  --lh--theme--light--primary: #355c7d;
+  --lh--theme--light--secondary: #4476a1;
+  --lh--theme--light--accent: #5d90ba;
+  --lh--theme--light--dark: #264259;
+  --lh--theme--light--background: #ffffff;
+  --lh--theme--light--background-off: #f9f9f9;
+  --lh--theme--light--footer: #0d141a;
+
+  /* https://codepen.io/sosuke/pen/Pjoqqp */
+  --lh--theme--light--primary--filter: invert(36%) sepia(6%) saturate(4007%) hue-rotate(166deg) brightness(88%) contrast(89%);
+  --lh--theme--light--secondary--filter: invert(39%) sepia(84%) saturate(292%) hue-rotate(166deg) brightness(93%) contrast(94%);
+  --lh--theme--light--accent--filter: invert(56%) sepia(18%) saturate(1076%) hue-rotate(165deg) brightness(94%) contrast(84%);
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+
+  scroll-behavior: smooth;
+}
+
+section {
+  width: 100%;
+  min-height: 560px;
+  padding: 4rem 0;
+}
+
+.content-wrapper {
+  height: 100%;
+  width: var(--page--content--max-width);
+  margin: auto;
+  padding: 0 4rem;
+}
+
+@media (max-width: 1200px) {
+  .content-wrapper {
+    padding: 3rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .content-wrapper {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .content-wrapper {
+    padding: 1rem;
+  }
+}
+
+.center-wrapper {
+  margin: 0 auto;
+  width: clamp(300px, 100%, 660px);
+}
+
+h1,
+h2 {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a.btn,
+button {
+  display: block;
+  width: fit-content;
+  border-radius: 4px;
+  box-shadow: none;
+  border: none;
+  padding: 1em 2em;
+  font-size: 1rem;
+}
+
+a.btn.cta,
+button.cta {
+  background-color: var(--lh--theme--light--secondary);
+  color: var(--lh--theme--light--background);
+}
+
+a.btn.cta:hover,
+a.btn.cta:active,
+a.btn.cta:focus,
+a.btn.cta:focus-within,
+button.cta:hover,
+button.cta:active,
+button.cta:focus,
+button.cta:focus-within {
+  background-color: var(--lh--theme--light--accent);
+}
+
+ul,
+li {
+  --list-padding: 1em;
+  padding-left: var(--list-padding);
+}
+
+ul li::marker {
+  content: "\f00c";
+  color: inherit;
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+}
