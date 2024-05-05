@@ -17,7 +17,8 @@
   #footer .content-wrapper {
     flex-direction: column-reverse;
     align-items: center;
-    gap: 1rem;
+    text-align: center;
+    gap: 2rem;
   }
 }
 
