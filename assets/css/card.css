@@ -22,12 +22,15 @@
   box-shadow: 0 6px 30px 7px #2125471a;
   padding: 3rem;
   width: clamp(240px, 100%, 420px);
-
-  transform-origin: center;
-  transition-duration: 200ms;
 }
-.card:hover {
-  transform: translateY(-16px);
+@media (min-width: 768px) {
+  .card {
+    transform-origin: center;
+    transition-duration: 200ms;
+  }
+  .card:hover {
+    transform: translateY(-16px);
+  }
 }
 
 .card i {

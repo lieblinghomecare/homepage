@@ -103,15 +103,16 @@ button.cta:focus-within {
   background-color: var(--lh--theme--light--accent);
 }
 
-ul,
 li {
-  --list-padding: 1em;
+  --list-padding: 0.5em;
   padding-left: var(--list-padding);
+
+  list-style: "\f00c";
 }
 
-ul li::marker {
-  content: "\f00c";
+ul > li::marker {
   color: inherit;
   font-family: 'Font Awesome 5 Free';
+  font-size: 0.8em;
   font-weight: 900;
 }
