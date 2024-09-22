@@ -132,6 +132,18 @@
   padding: 2rem;
 }
 
+#testimonies .content-wrapper {
+  display: grid;
+  place-items: center;
+}
+
+#testimonies .content-wrapper > .testimonial {
+  opacity: 0;
+}
+#testimonies .content-wrapper > .testimonial.animated {
+  animation: slide-in-from-right 1s forwards;
+}
+
 #contact h1 {
   margin: auto;
   width: fit-content;

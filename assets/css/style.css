@@ -39,6 +39,10 @@ section {
   padding: 4rem 0;
 }
 
+section.short {
+  min-height: unset;
+}
+
 .content-wrapper {
   height: 100%;
   width: var(--page--content--max-width);

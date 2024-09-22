@@ -1,0 +1,11 @@
+.testimonial .testimonial-item {
+  max-width: 40ch;
+}
+
+.testimonial .testimonial-author {
+  margin-top: 1rem;
+  text-align: end;
+}
+.testimonial .testimonial-author:before {
+  content: "— "
+}
