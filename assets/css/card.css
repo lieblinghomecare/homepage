@@ -1,19 +1,8 @@
-
 .card-list {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  justify-items: center;
-  gap: 2rem;
-}
-@media (max-width: 1200px) {
-  .card-list {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-@media (max-width: 768px) {
-  .card-list {
-    grid-template-columns: repeat(1, 1fr);
-  }
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
 }
 
 .card {
@@ -22,12 +11,15 @@
   box-shadow: 0 6px 30px 7px #2125471a;
   padding: 3rem;
   width: clamp(240px, 100%, 420px);
+  align-self: stretch;
 }
+
 @media (min-width: 768px) {
   .card {
     transform-origin: center;
     transition-duration: 200ms;
   }
+
   .card:hover {
     transform: translateY(-16px);
   }
@@ -57,6 +49,7 @@ figure.card-team img {
   transform-origin: center;
   transition-duration: 400ms;
 }
+
 figure.card-team:hover img {
   transform: scale(1.1);
 }
@@ -64,7 +57,7 @@ figure.card-team:hover img {
 figure.card-team figcaption {
   position: absolute;
 
-  background: linear-gradient(180deg,rgba(10, 10, 10, 0) 0%,rgb(1,1,1) 100%);
+  background: linear-gradient(180deg, rgba(10, 10, 10, 0) 0%, rgb(1, 1, 1) 100%);
 
   display: flex;
   flex-direction: column;
