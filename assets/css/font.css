@@ -12,6 +12,20 @@ h1 {
   }
 }
 
+h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.2;
+  text-transform: capitalize;
+}
+
+@media (max-width: 996px) {
+  h2 {
+    font-size: 2.2rem;
+  }
+}
+
 h3 {
   font-size: 1.4rem;
   font-weight: 700;
@@ -26,7 +40,7 @@ p {
   line-height: 1.5;
 }
 
-blockquote > p {
+blockquote>p {
   font-style: italic;
   font-size: 1.2em;
   font-weight: 500;
@@ -37,18 +51,18 @@ blockquote {
   font-weight: 400;
 }
 
-blockquote > p::before,
-blockquote > p::after {
+blockquote>p::before,
+blockquote>p::after {
   font-size: 1.4em;
   line-height: 0;
 }
 
-blockquote > p::before {
+blockquote>p::before {
   content: open-quote;
   margin-right: 0.2em;
 }
 
-blockquote > p::after {
+blockquote>p::after {
   content: close-quote;
   margin-left: 0.2em;
 
