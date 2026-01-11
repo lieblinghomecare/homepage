@@ -66,17 +66,25 @@
   margin-bottom: 1em;
 }
 
-#testimonies .team-member {
+#team .team-member {
   display: grid;
   place-items: center;
 }
 
-#testimonies .team-member>.testimonial {
+#team .team-member .testimonial {
   opacity: 0;
 }
 
-#testimonies .team-member>.testimonial.animated {
+#team .team-member .testimonial.animated {
   animation: slide-in-from-right 1s forwards;
+}
+
+#team .team-member .testimonial.animated:nth-child(2) {
+  animation-delay: 300ms;
+}
+
+#team .team-member .testimonial.animated:nth-child(3) {
+  animation-delay: 600ms;
 }
 
 /* Career */

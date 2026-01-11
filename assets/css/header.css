@@ -107,9 +107,15 @@
   width: 65px;
 }
 
+#header .icon-group {
+  display: flex;
+  flex-direction: row;
+}
+
 #header .icon {
   flex-shrink: 0;
   filter: brightness(0) invert(1);
+  margin: 10px;
 }
 
 #header .icon-stack {
