@@ -1,13 +1,11 @@
-.testimonial+.testimonial {
-  margin-top: 2rem;
-}
-
 .testimonial .testimonial-item {
   max-width: 40ch;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .testimonial .testimonial-author {
-  margin-top: 1rem;
+  margin-top: 0.5rem;
   text-align: end;
 }
 
