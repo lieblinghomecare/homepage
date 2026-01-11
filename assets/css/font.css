@@ -1,4 +1,4 @@
-h1 {
+h2 {
   font-size: 3.75rem;
   font-weight: 700;
   font-style: normal;
@@ -7,22 +7,8 @@ h1 {
 }
 
 @media (max-width: 996px) {
-  h1 {
-    font-size: 3rem;
-  }
-}
-
-h2 {
-  font-size: 3rem;
-  font-weight: 700;
-  font-style: normal;
-  line-height: 1.2;
-  text-transform: capitalize;
-}
-
-@media (max-width: 996px) {
   h2 {
-    font-size: 2.2rem;
+    font-size: 3rem;
   }
 }
 

@@ -14,11 +14,13 @@
 
   z-index: 100;
 }
+
 @media (max-width: 1200px) {
   #header {
     top: -20px;
   }
 }
+
 @media (max-width: 768px) {
   #header {
     top: -40px;
@@ -30,11 +32,13 @@
   top: 0;
   height: 80px;
 }
+
 @media (max-width: 1200px) {
   #header .header-sticky {
     height: 100px;
   }
 }
+
 @media (max-width: 768px) {
   #header .header-sticky {
     height: 80px;
@@ -113,19 +117,17 @@
   flex-direction: column;
   font-size: 1.2rem;
 }
+
 @media (max-width: 900px) {
   #header .icon-stack:has([href*="mail"]) {
     display: none;
   }
 }
+
 @media (max-width: 576px) {
   #header .icon-stack:has([href*="tel"]) {
     display: none;
   }
-}
-
-#header .icon-stack>a {
-  color: var(--lh--theme--light--background);
 }
 
 #header .icon-stack>span {
