@@ -21,6 +21,12 @@
   color-scheme: dark light;
 } */
 
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
 /* min body height */
 
 body {
@@ -36,7 +42,9 @@ video {
   max-width: 100%;
 }
 
-ul, li, ol {
+ul,
+li,
+ol {
   list-style-type: none;
   list-style: unset;
 }

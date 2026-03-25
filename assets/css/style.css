@@ -32,7 +32,14 @@ html {
   font-size: 16px;
   font-weight: 400;
 
+  max-width: 100%;
+  overflow-x: hidden;
   scroll-behavior: smooth;
+}
+
+body {
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 section {
