@@ -277,9 +277,31 @@ h3 {
   padding-block: clamp(2.3rem, 4.8vw, 3.5rem);
 }
 
-.section--mist {
-  border-block: 1px solid var(--line);
-  background: var(--mist);
+.section--dark {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.section--dark h2 {
+  color: inherit;
+}
+
+.section--dark p {
+  color: #e4edf4;
+}
+
+.section--dark .button--outline {
+  border-color: var(--white);
+  color: var(--white);
+}
+
+.section--dark .button--outline:hover {
+  background: var(--white);
+  color: var(--navy);
+}
+
+.section--dark .button:focus-visible {
+  outline-color: var(--white);
 }
 
 .section--paper {
@@ -379,10 +401,7 @@ h3 {
 .founder-portrait img {
   width: 100%;
   height: auto;
-  aspect-ratio: 1.25;
   border-radius: .85rem;
-  object-fit: cover;
-  object-position: 50% 29%;
 }
 
 .founder-portrait figcaption {
@@ -426,19 +445,6 @@ h3 {
 }
 
 /* Contact and footer */
-
-.contact-section {
-  background: var(--navy);
-  color: var(--white);
-}
-
-.contact-section h2 {
-  color: var(--white);
-}
-
-.contact-section p {
-  color: #e4edf4;
-}
 
 .contact-methods {
   display: grid;
